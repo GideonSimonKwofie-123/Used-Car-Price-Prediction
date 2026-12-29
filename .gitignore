@@ -1,0 +1,44 @@
+datasets/countries/
+datasets/raw/
+catboost_info/
+pages_old/
+_archive_ghana_replaced/
+*_backup.py
+*_v2_backup.py
+*_v3_backup.py
+*.ipynb
+__pycache__/
+.ipynb_checkpoints/
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.streamlit/secrets.toml
+
+# Python cache files
+*.pyc
+*.pyo
+
+# Log files
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+# Large datasets
+datasets/countries/
+datasets/raw/
+datasets/processed/
+datasets/archive.zip
+
+# Large trained machine learning models
+*.cbm
+
+# Temporary model training files
+catboost_info/
+# Unnecessary empty file
+/python

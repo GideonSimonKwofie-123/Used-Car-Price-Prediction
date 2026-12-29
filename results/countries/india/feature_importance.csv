@@ -1,0 +1,12 @@
+Feature,Importance,Method
+Vehicle age,0.557,Permutation importance (drop in R-squared)
+Power (bhp),0.331,Permutation importance (drop in R-squared)
+Engine (cc),0.079,Permutation importance (drop in R-squared)
+Brand,0.069,Permutation importance (drop in R-squared)
+Fuel type,0.022,Permutation importance (drop in R-squared)
+Kilometres driven,0.015,Permutation importance (drop in R-squared)
+Fuel economy,0.013,Permutation importance (drop in R-squared)
+Owners,0.005,Permutation importance (drop in R-squared)
+Transmission,0.004,Permutation importance (drop in R-squared)
+Seats,0.004,Permutation importance (drop in R-squared)
+Seller type,0.001,Permutation importance (drop in R-squared)

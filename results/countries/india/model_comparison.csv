@@ -1,0 +1,8 @@
+Model,Type,MAE,RMSE,R2,Notes
+Gradient Boosting (tuned),Ensemble,67607.0,113508.0,0.942,Selected model (highest cross-validated R-squared)
+Random Forest,Ensemble,68646.0,112102.0,0.943,
+Random Forest (tuned),Ensemble,69654.0,121031.0,0.934,
+Gradient Boosting,Ensemble,71011.0,122479.0,0.932,
+Decision Tree,Single tree,86134.0,172706.0,0.866,
+Multiple Linear Regression (baseline),Multiple regression,92346.0,172781.0,0.866,
+Ridge Regression,Multiple regression,92573.0,174388.0,0.863,

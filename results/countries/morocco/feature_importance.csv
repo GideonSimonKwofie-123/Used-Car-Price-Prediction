@@ -1,0 +1,12 @@
+Feature,Importance,Method
+Year,36.2,CatBoost importance (%)
+Brand,14.0,CatBoost importance (%)
+Model,12.3,CatBoost importance (%)
+Gearbox,8.9,CatBoost importance (%)
+Fiscal power,7.3,CatBoost importance (%)
+Fuel,5.9,CatBoost importance (%)
+Mileage km,4.8,CatBoost importance (%)
+Condition,4.5,CatBoost importance (%)
+Origin,3.9,CatBoost importance (%)
+First owner,1.4,CatBoost importance (%)
+Doors,0.8,CatBoost importance (%)

@@ -1,0 +1,12 @@
+Feature,Importance,Method
+Model year,22.0,CatBoost importance (%)
+Mileage,18.7,CatBoost importance (%)
+Engine size,17.7,CatBoost importance (%)
+Manufacturer,14.0,CatBoost importance (%)
+Model and trim,13.3,CatBoost importance (%)
+Drivetrain,9.4,CatBoost importance (%)
+Fuel type,3.0,CatBoost importance (%)
+Transmission,1.1,CatBoost importance (%)
+Accident history,0.4,CatBoost importance (%)
+Personal use,0.3,CatBoost importance (%)
+One owner,0.2,CatBoost importance (%)

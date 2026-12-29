@@ -1,0 +1,29 @@
+Country,Check,Result,Detail
+United States,predictions valid,PASS,"149,394 predictions"
+United States,beats the baseline,PASS,"MAE 2,841 vs 12,205"
+United States,model is useful (R2 >= 0.5),PASS,R2 0.913
+United States,matches saved results,PASS,"MAE 2,841 vs saved 2,841; R2 0.913 vs 0.913"
+United States,no overfitting (gap < 0.08),PASS,train minus test R2 = -0.002
+United States,no systematic bias,PASS,mean log error = +0.002
+India,predictions valid,PASS,"1,343 predictions"
+India,beats the baseline,PASS,"MAE 67,607 vs 227,746"
+India,model is useful (R2 >= 0.5),PASS,R2 0.942
+India,matches saved results,PASS,"MAE 67,607 vs saved 67,607; R2 0.942 vs 0.942"
+India,no overfitting (gap < 0.08),PASS,train minus test R2 = 0.027
+India,no systematic bias,PASS,mean log error = -0.000
+Morocco,predictions valid,PASS,"14,749 predictions"
+Morocco,beats the baseline,PASS,"MAE 19,953 vs 65,587"
+Morocco,model is useful (R2 >= 0.5),PASS,R2 0.796
+Morocco,matches saved results,PASS,"MAE 19,953 vs saved 19,953; R2 0.796 vs 0.796"
+Morocco,no overfitting (gap < 0.08),PASS,train minus test R2 = 0.035
+Morocco,no systematic bias,PASS,mean log error = +0.005
+Germany,predictions valid,PASS,"14,872 predictions"
+Germany,beats the baseline,PASS,"MAE 3,679 vs 13,479"
+Germany,model is useful (R2 >= 0.5),PASS,R2 0.946
+Germany,matches saved results,PASS,"MAE 3,679 vs saved 3,679; R2 0.946 vs 0.946"
+Germany,no overfitting (gap < 0.08),PASS,train minus test R2 = 0.018
+Germany,no systematic bias,PASS,mean log error = -0.004
+United States,learns real signal only,PASS,"real R2 0.91, shuffled R2 0.01"
+India,learns real signal only,PASS,"real R2 0.92, shuffled R2 -0.08"
+Morocco,learns real signal only,PASS,"real R2 0.79, shuffled R2 -0.02"
+Germany,learns real signal only,PASS,"real R2 0.92, shuffled R2 -0.03"

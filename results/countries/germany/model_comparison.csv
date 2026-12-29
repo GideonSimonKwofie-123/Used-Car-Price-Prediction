@@ -1,0 +1,4 @@
+Model,Type,MAE,RMSE,R2,Notes
+Baseline (median price per make),Baseline,13479.0,24842.0,0.554,Reference point
+Multiple Linear Regression (log price),Multiple regression,8177.0,21352.0,0.671,
+CatBoost (log price),Ensemble,3679.0,8636.0,0.946,"Selected model; 52.4% of estimates within 10%, 79.1% within 20%"

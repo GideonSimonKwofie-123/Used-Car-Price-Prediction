@@ -1,0 +1,5 @@
+Model,Type,MAE,RMSE,R2,Notes
+Multiple Linear Regression,Multiple regression,36052.42,77015.28,0.6258,394 negative price predictions
+Random Forest,Ensemble,20615.04,63646.83,0.7444,"Initial comparison, default settings"
+Extra Trees,Ensemble,19601.07,62397.54,0.7543,Lowest error so far; initial comparison
+Gradient Boosting,Ensemble,29483.17,70023.49,0.6906,"Initial comparison; shallow trees, not yet tuned"

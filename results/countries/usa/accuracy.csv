@@ -1,0 +1,4 @@
+Metric,Value
+Median absolute % error,6.2%
+Within 10% of actual,69.6%
+Within 20% of actual,91.3%

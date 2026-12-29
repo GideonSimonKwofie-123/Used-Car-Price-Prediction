@@ -1,0 +1,10 @@
+Feature,Importance,Method
+Power hp,27.6,CatBoost importance (%)
+First registration year,20.7,CatBoost importance (%)
+Mileage km,15.4,CatBoost importance (%)
+Make,15.4,CatBoost importance (%)
+Model,6.7,CatBoost importance (%)
+Fuel category,5.1,CatBoost importance (%)
+Body type,4.0,CatBoost importance (%)
+Transmission category,3.9,CatBoost importance (%)
+Seller category,1.2,CatBoost importance (%)
